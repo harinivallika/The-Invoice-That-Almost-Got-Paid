@@ -1,2 +1,16 @@
-# Created by pytest automatically.
-*
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv/
+venv/
+.pytest_cache/
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/.secret_key
+uploads/*
+!uploads/.gitkeep
+*.log
+.DS_Store
+Thumbs.db
