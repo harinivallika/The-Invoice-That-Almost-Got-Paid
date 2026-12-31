@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: smart-invoice-validator
+    env: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/stats
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: MATH_TOLERANCE
+        value: "0.02"
+      - key: OCR_LOW_CONFIDENCE_THRESHOLD
+        value: "70.0"
